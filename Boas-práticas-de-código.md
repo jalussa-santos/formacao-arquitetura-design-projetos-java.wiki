@@ -1,0 +1,1 @@
+Padrão Tell, don't ask e Fail Fast

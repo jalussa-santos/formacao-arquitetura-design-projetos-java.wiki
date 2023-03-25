@@ -17,3 +17,7 @@
 ##### Coesão:
 
 *  Coesão é quando você tem uma harmonia entre elementos. A união harmônica seria as coisas que tem dentro de uma classe. Os atributos e os métodos devem estar em harmonia, devem estar unidos e devem representar coisas em comum. Cada classe deve ser responsável por apenas uma coisa, e deve executar esta tarefa muito bem.
+
+##### Encapsulamento:
+
+*  Encapsulamento é proteger, blindar uma classe contra influências externas, contra manipulações externas que podem prejudicar a consistência das informações.

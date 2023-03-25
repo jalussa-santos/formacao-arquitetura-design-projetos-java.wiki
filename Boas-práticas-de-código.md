@@ -7,4 +7,5 @@
 * Utilizado para realizar uma ação no objeto (ex.: alteração de status), mandando o próprio objeto realizar a ação e não perguntando para o objeto se uma classe externa pode ou não pode fazer a ação. A responsabilidade fica para o próprio objeto
 
 #### Fail Fast
-*  
+*  Uma mentalidade de falha rápida é uma mentalidade em que indivíduos ou organizações identificam falhas rapidamente, em vez de permitir que elas persistam ou sejam descobertas posteriormente em um processo de desenvolvimento. Ao falhar rapidamente, os desenvolvedores aprendem o que não funcionará e podem passar rapidamente para uma abordagem melhor.
+* O caso de erro é feito antes para falhar o quanto antes ao ocorrer erro

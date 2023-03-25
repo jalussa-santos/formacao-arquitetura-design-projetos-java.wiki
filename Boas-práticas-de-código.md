@@ -14,6 +14,6 @@
 
 #### Orientação a objetos
 
-**Coesão:**
+##### Coesão:
 
-*  O "Tell, Don't Ask" é um dos inúmeros princípios para deixar nosso código mais próximo do que a Orientação a Objetos sugere, e é muito simples de implementar.
+*  Coesão é quando você tem uma harmonia entre elementos. A união harmônica seria as coisas que tem dentro de uma classe. Os atributos e os métodos devem estar em harmonia, devem estar unidos e devem representar coisas em comum. Cada classe deve ser responsável por apenas uma coisa, e deve executar esta tarefa muito bem.

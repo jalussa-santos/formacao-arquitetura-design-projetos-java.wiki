@@ -20,4 +20,4 @@
 
 ##### Encapsulamento:
 
-*  Encapsulamento é proteger, blindar uma classe contra influências externas, contra manipulações externas que podem prejudicar a consistência das informações.
+*  Encapsulamento é proteger, blindar uma classe contra influências externas, contra manipulações externas que podem prejudicar a consistência das informações. Ao encapsular o acesso a determinados dados, liberando acesso apenas ao necessário, os objetos da nossa classe se tornam mais fáceis de serem utilizados.

@@ -21,3 +21,8 @@
 ##### Encapsulamento:
 
 *  Encapsulamento é proteger, blindar uma classe contra influências externas, contra manipulações externas que podem prejudicar a consistência das informações. Ao encapsular o acesso a determinados dados, liberando acesso apenas ao necessário, os objetos da nossa classe se tornam mais fáceis de serem utilizados.
+
+##### Acoplamento:
+
+*  Acoplamento é a ação de você acoplar, você fazer um agrupamento aos pares. O acoplamento forte gera uma fragilidade muito grande no código da aplicação. Porque qualquer mudança em um ponto pode gerar impactos em muitos outros pontos. Não dá para não ter acoplamento, seguindo a orientação a objetos, a ideia é que tenhamos várias classes no nosso projeto. E não tem como, uma classe vai ter que conversar com a outra. O problema é quando a  classe está conhecendo detalhes demais da outra classe e isso causa uma dependência muito forte e qualquer mudança que você faça na classe B provavelmente vai gerar um impacto na classe A e todas as outras classes que fazem a utilização dessa classe B.
+

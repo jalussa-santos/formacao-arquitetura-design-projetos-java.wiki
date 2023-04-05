@@ -3,10 +3,12 @@
 ## Padrão Tell, don't ask e Fail Fast
 
 #### Padrão Tell, don't ask
+
 *  O "Tell, Don't Ask" é um dos inúmeros princípios para deixar nosso código mais próximo do que a Orientação a Objetos sugere, e é muito simples de implementar.
 * Utilizado para realizar uma ação no objeto (ex.: alteração de status), mandando o próprio objeto realizar a ação e não perguntando para o objeto se uma classe externa pode ou não pode fazer a ação. A responsabilidade fica para o próprio objeto
 
 #### Fail Fast
+
 *  Uma mentalidade de falha rápida é uma mentalidade em que indivíduos ou organizações identificam falhas rapidamente, em vez de permitir que elas persistam ou sejam descobertas posteriormente em um processo de desenvolvimento. Ao falhar rapidamente, os desenvolvedores aprendem o que não funcionará e podem passar rapidamente para uma abordagem melhor.
 * O caso de erro é feito antes para falhar o quanto antes ao ocorrer erro
 
@@ -14,15 +16,26 @@
 
 #### Orientação a objetos
 
-##### Coesão:
+##### Coesão
 
 *  Coesão é quando você tem uma harmonia entre elementos. A união harmônica seria as coisas que tem dentro de uma classe. Os atributos e os métodos devem estar em harmonia, devem estar unidos e devem representar coisas em comum. Cada classe deve ser responsável por apenas uma coisa, e deve executar esta tarefa muito bem. Em resumo, uma classe coesa faz bem uma única coisa e classes coesas não devem ter várias responsabilidades.
 
-##### Encapsulamento:
+##### Encapsulamento
 
 *  Encapsulamento é proteger, blindar uma classe contra influências externas, contra manipulações externas que podem prejudicar a consistência das informações. Ao encapsular o acesso a determinados dados, liberando acesso apenas ao necessário, os objetos da nossa classe se tornam mais fáceis de serem utilizados. Em resumo, o encapsulamento torna o uso das nossas classes mais fácil e intuitivo, Getters e setters não são formas eficientes de aplicar encapsulamento e é interessante fornecer acesso apenas ao que é necessário em nossas classes.
 
-##### Acoplamento:
+##### Acoplamento
 
 *  Acoplamento é a ação de você acoplar, você fazer um agrupamento aos pares. O acoplamento forte gera uma fragilidade muito grande no código da aplicação, porque qualquer mudança em um ponto pode gerar impactos em muitos outros pontos. Não dá para não ter acoplamento, seguindo a orientação a objetos, a ideia é que tenhamos várias classes no nosso projeto. Algumas classes precisarão de outras, para que não tenham muitas responsabilidades. O problema é quando a  classe está conhecendo detalhes demais da outra classe e isso causa uma dependência muito forte e qualquer mudança que você faça na classe B provavelmente vai gerar um impacto na classe A e todas as outras classes que fazem a utilização dessa classe B.
+
+#### Melhorando a coesão
+
+##### Refatoração - Extrair Classe:
+
+*  Refatorações servem para melhorar o design do código, e não o funcionamento do sistema. Uma refatoração não deve influenciar em nada no funcionamento.
+
+##### Princípio de Responsabilidade Única (SRP): 
+
+* O primeiro princípio do SOLID que é a letra S que significa Single Responsibility Principle, o princípio da responsabilidade única. Ele está diretamente relacionado com a coesão. A definição mais formal do princípio de responsabilidade única é: Uma classe (ou módulo, função, etc) deve ter um e apenas um motivo para muda, ela tem que mudar sempre que for algo relacionado com ela, relacionado aos comportamentos que de fato são de sua responsabilidade. Quando aplicado esse princípio da responsabilidade única, o foco é manter uma alta coesão no no código, deixando as classes pequenas, enxutas e deixá-las com bastante coesão para que assim elas tenham realmente um único motivo para mudar. Então sempre que for necessário fazer uma alteração no projeto, a mexida será em um único ponto do sistema.
+
 

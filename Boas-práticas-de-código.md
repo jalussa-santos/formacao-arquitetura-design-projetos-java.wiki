@@ -30,12 +30,16 @@
 
 #### Melhorando a coesão
 
-##### Refatoração - Extrair Classe:
+##### Refatoração - Extrair Classe
 
 *  Refatorações servem para melhorar o design do código, e não o funcionamento do sistema. Uma refatoração não deve influenciar em nada no funcionamento.
 
-##### Princípio de Responsabilidade Única (SRP): 
+##### Princípio de Responsabilidade Única (SRP)
 
 * O primeiro princípio do SOLID que é a letra S que significa Single Responsibility Principle, o princípio da responsabilidade única. Ele está diretamente relacionado com a coesão. A definição mais formal do princípio de responsabilidade única é: Uma classe (ou módulo, função, etc) deve ter um e apenas um motivo para muda, ela tem que mudar sempre que for algo relacionado com ela, relacionado aos comportamentos que de fato são de sua responsabilidade. Quando aplicado esse princípio da responsabilidade única, o foco é manter uma alta coesão no código, deixando as classes pequenas, enxutas e deixá-las com bastante coesão para que assim elas tenham realmente um único motivo para mudar. Então sempre que for necessário fazer uma alteração no projeto, a mexida será em um único ponto do sistema.
 
+#### Reduzindo o acoplamento
 
+##### Princípio Aberto/Fechado (OCP)
+
+* O segundo princípio do SOLID que é a letra O que significa Open Closed, princípio do aberto fechado. Ele permite deixar a classe mais extensível extraindo validações utilizando interface e polimorfismo, é possível adicionar novas características, novos comportamentos sem ter que ficar alterando o código daquela classe. Então a ideia do princípio aberto fechado é que entidades de software, entidades entendam como classes, módulos, funções ou coisas do gênero, elas deveriam estar sempre abertas para a extensão para você adicionar coisas novas, novos comportamentos, porém fechadas para modificação, pois quanto menos mexer, modificar uma classe, melhor, porque mais estável ela vai ficar, diminuí o risco de introduzir bugs no software

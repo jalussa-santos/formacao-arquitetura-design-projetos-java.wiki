@@ -43,3 +43,13 @@
 ##### Princípio Aberto/Fechado (OCP)
 
 * O segundo princípio do SOLID que é a letra O que significa Open Closed, princípio do aberto fechado. Ele permite deixar a classe mais extensível extraindo validações utilizando interface e polimorfismo, é possível adicionar novas características, novos comportamentos sem ter que ficar alterando o código daquela classe. Então a ideia do princípio aberto fechado é que entidades de software, entidades entendam como classes, módulos, funções ou coisas do gênero, elas deveriam estar sempre abertas para a extensão para você adicionar coisas novas, novos comportamentos, porém fechadas para modificação, pois quanto menos mexer, modificar uma classe, melhor, porque mais estável ela vai ficar, diminuí o risco de introduzir bugs no software
+
+#### Resolvendo herança indesejada
+
+##### Princípio de substituição de Liskov (LSP)
+
+* O terceiro princípio do SOLID que é a letra L do SOLID que é o Liskov Substitution Principle,  princípio da substituição de Liskov.
+
+##### Método abstrato e Implementação de ENUM
+
+* 

@@ -48,8 +48,4 @@
 
 ##### Princípio de substituição de Liskov (LSP)
 
-* O terceiro princípio do SOLID que é a letra L do SOLID que é o Liskov Substitution Principle,  princípio da substituição de Liskov.
-
-##### Método abstrato e Implementação de ENUM
-
-* 
+* O terceiro princípio do SOLID que é a letra L do SOLID que é o Liskov Substitution Principle,  princípio da substituição de Liskov, onde os objetos de uma superclasse devem ser substituíveis por objetos de suas subclasses sem quebrar a aplicação. Todas as classes filhas devem ter o mesmo comportamento que a classe pai, caso não tenham, está sendo aplicado Herança de maneira indesejada e fazendo uma abstração errada. Quando usamos herança de maneira errada, acabamos tendo um comportamento inesperado, algo que é parecido com o outro, a classe era parecida com a outra e usamos herança para reaproveitar e aí geramos um efeito colateral que nem recebeu. Nós usamos a herança de maneira errada só para reaproveitar alguns atributos e métodos, e acabamos tendo comportamentos inesperados, tendo funções que não deveriam receber aquele tipo de objeto ferindo o princípio de Liskov. Joshua Bloch, recomenda no livro "Effective Java" (Java Efetivo), favorecer e priorizar a composição porque às vezes a herança vai gerar um efeito colateral.

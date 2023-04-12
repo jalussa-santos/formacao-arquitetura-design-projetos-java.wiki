@@ -12,9 +12,7 @@
 *  Uma mentalidade de falha rápida é uma mentalidade em que indivíduos ou organizações identificam falhas rapidamente, em vez de permitir que elas persistam ou sejam descobertas posteriormente em um processo de desenvolvimento. Ao falhar rapidamente, os desenvolvedores aprendem o que não funcionará e podem passar rapidamente para uma abordagem melhor.
 * O caso de erro é feito antes para falhar o quanto antes ao ocorrer erro
 
-## SOLID 
-
-#### Orientação a objetos
+## Orientação a objetos
 
 ##### Coesão
 
@@ -27,6 +25,8 @@
 ##### Acoplamento
 
 *  Acoplamento é a ação de você acoplar, você fazer um agrupamento aos pares. O acoplamento forte gera uma fragilidade muito grande no código da aplicação, porque qualquer mudança em um ponto pode gerar impactos em muitos outros pontos. Não dá para não ter acoplamento, seguindo a orientação a objetos, a ideia é que tenhamos várias classes no nosso projeto. Algumas classes precisarão de outras, para que não tenham muitas responsabilidades. O problema é quando a  classe está conhecendo detalhes demais da outra classe e isso causa uma dependência muito forte e qualquer mudança que você faça na classe B provavelmente vai gerar um impacto na classe A e todas as outras classes que fazem a utilização dessa classe B.
+
+## SOLID 
 
 #### Melhorando a coesão
 
@@ -44,10 +44,18 @@
 
 * O segundo princípio do SOLID que é a letra O que significa Open Closed, princípio do aberto fechado. Ele permite deixar a classe mais extensível extraindo validações utilizando interface e polimorfismo, é possível adicionar novas características, novos comportamentos sem ter que ficar alterando o código daquela classe. Então a ideia do princípio aberto fechado é que entidades de software, entidades entendam como classes, módulos, funções ou coisas do gênero, elas deveriam estar sempre abertas para a extensão para você adicionar coisas novas, novos comportamentos, porém fechadas para modificação, pois quanto menos mexer, modificar uma classe, melhor, porque mais estável ela vai ficar, diminuí o risco de introduzir bugs no software.
 
-Exemplo: Classe ReajusteService
+* Exemplo: Classe ReajusteService
 
 #### Resolvendo herança indesejada
 
 ##### Princípio de substituição de Liskov (LSP)
 
-* O terceiro princípio do SOLID que é a letra L do SOLID que é o Liskov Substitution Principle,  princípio da substituição de Liskov, onde os objetos de uma superclasse devem ser substituíveis por objetos de suas subclasses sem quebrar a aplicação. Todas as classes filhas devem ter o mesmo comportamento que a classe pai, caso não tenham, está sendo aplicado Herança de maneira indesejada e fazendo uma abstração errada. Quando usamos herança de maneira errada, acabamos tendo um comportamento inesperado, algo que é parecido com o outro, a classe era parecida com a outra e usamos herança para reaproveitar e aí geramos um efeito colateral que nem recebeu. Nós usamos a herança de maneira errada só para reaproveitar alguns atributos e métodos, e acabamos tendo comportamentos inesperados, tendo funções que não deveriam receber aquele tipo de objeto ferindo o princípio de Liskov. Joshua Bloch, recomenda no livro "Effective Java" (Java Efetivo), favorecer e priorizar a composição porque às vezes a herança vai gerar um efeito colateral.
+* O terceiro princípio do SOLID que é a letra L do SOLID que significa Liskov Substitution Principle,  princípio da substituição de Liskov, onde os objetos de uma superclasse devem ser substituíveis por objetos de suas subclasses sem quebrar a aplicação. Todas as classes filhas devem ter o mesmo comportamento que a classe pai, caso não tenham, está sendo aplicado Herança de maneira indesejada e fazendo uma abstração errada. Quando usamos herança de maneira errada, acabamos tendo um comportamento inesperado, algo que é parecido com o outro, a classe era parecida com a outra e usamos herança para reaproveitar e aí geramos um efeito colateral que nem recebeu. Nós usamos a herança de maneira errada só para reaproveitar alguns atributos e métodos, e acabamos tendo comportamentos inesperados, tendo funções que não deveriam receber aquele tipo de objeto ferindo o princípio de Liskov. Joshua Bloch, recomenda no livro "Effective Java" (Java Efetivo), favorecer e priorizar a composição porque às vezes a herança vai gerar um efeito colateral.
+
+#### Trabalhando com abstrações
+
+##### Princípio da inversão de dependências (DIP) 
+
+* O último princípio do SOLID que é a letra D  do SOLID que significa Dependency Inversion Principle, princípio da inversão de dependências. Quando implementada a classe "ReajusteService" com o Open-Closed Principle automaticamente foi implementando também o princípio da inversão de dependências com o uso de interfaces e do polimorfismo. Então a ideia é que abstrações não devem depender de implementações e devem ser totalmente abstratas, não dependendo de nenhuma implementação específica. Já a implementação deve depender de uma abstração. E foi exatamente o que fizemos aqui na implementação.
+
+* Exemplo: As implementações de validações,"ValidacaoPeriodicidade", "ValidacaoPercentualReajuste" e elas dependem de uma abstração que é o conceito de validação de reajuste que é justamente essa interface. Então são as implementações que estão dependendo da abstração, que é a interface, que é o conceito de validar um reajuste

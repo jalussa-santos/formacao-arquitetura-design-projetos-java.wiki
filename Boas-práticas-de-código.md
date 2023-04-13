@@ -54,6 +54,10 @@
 
 #### Trabalhando com abstrações
 
+##### Princípio da Segregação de Interface (ISP)
+
+* O quarto princípio do SOLID é a letra I do SOLID que significa Interface Segregation Principle, princípio da segregação de interface. Uma classe não deve ser obrigada a implementar um método de determinada interface, se ele não será útil. Para isso, uma interface deverá ser extraída apenas com os métodos necessários.
+
 ##### Princípio da inversão de dependências (DIP) 
 
 * O último princípio do SOLID é a letra D  do SOLID que significa Dependency Inversion Principle, princípio da inversão de dependências. Quando implementada a classe "ReajusteService" com o Open-Closed Principle automaticamente foi implementando também o princípio da inversão de dependências com o uso de interfaces e do polimorfismo. Então a ideia é que abstrações não devem depender de implementações e devem ser totalmente abstratas, não dependendo de nenhuma implementação específica. Já a implementação deve depender de uma abstração. 

@@ -1,3 +1,5 @@
-###### Design Patterns
+## Design Patterns
 
-* [Strategy
+#### Strategy
+
+*  O Strategy

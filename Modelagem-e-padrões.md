@@ -8,4 +8,4 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 
 #### Strategy
 
-*  O Strategy deixa o código mais coeso onde cada classe tem a sua estratégia específica. Esse padrão visa resolver a existência de diversos ifs. Este padrão pode ser utilizado quando há diversos possíveis algoritmos para uma ação (como calcular imposto, por exemplo). Nele, nós separamos cada um dos possíveis algoritmos em classes separadas.
+*  O Strategy deixa o código mais coeso onde cada classe tem a sua estratégia específica. Esse padrão visa resolver a existência de diversos ifs. Este padrão pode ser utilizado quando há diversos possíveis algoritmos para uma ação (como calcular imposto, por exemplo). Nele, nós separamos cada um dos possíveis algoritmos em classes separadas. Mais informações: https://refactoring.guru/design-patterns/strategy

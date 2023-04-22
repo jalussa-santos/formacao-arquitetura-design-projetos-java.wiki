@@ -1,4 +1,6 @@
-# Padrões comportamentais
+# Aprendizados relacionados ao [projeto de Modelagem e padrões](https://github.com/users/jalussa-santos/projects/2)
+
+## Padrões comportamentais
 
 Padrões focados mais na parte de comportamento, na parte dos métodos de estado e interação entre os objetos
 

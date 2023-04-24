@@ -16,4 +16,4 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 
 #### Template Method
 
-*  O Template Method
+*  O Template Method . Mais informações: https://refactoring.guru/design-patterns/template-method

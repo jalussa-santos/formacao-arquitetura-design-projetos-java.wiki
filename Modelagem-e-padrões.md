@@ -13,3 +13,7 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 #### Chain of Responsability
 
 *  O Chain of Responsability é o padrão de corrente de responsabilidades onde eu tenho uma corrente, uma sequência, um fluxo de responsabilidades e vai verificando qual delas precisa ser aplicada. Se uma não for aplicada, ele está ligado e tem um elo com a próxima e ele vai chamar a próxima. Se for aplicada, aplicou e encerrou o fluxo. Ele é utilizado quando você tem essa situação de várias regras, mas não sabe qual delas precisa ser aplicada de cara. Então precisa verificar qual regra precisa ser aplicada e em cada classe implementar essa cadeia para conhecer a próxima utilizando o construtor. Então toda classe precisa receber como parâmetro no construtor quem será o próximo caso ela não seja aplicada. Mais informações: https://refactoring.guru/design-patterns/chain-of-responsibility
+
+#### Template Method
+
+*  O Template Method

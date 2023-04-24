@@ -16,4 +16,4 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 
 #### Template Method
 
-*  O Template Method . Mais informações: https://refactoring.guru/design-patterns/template-method
+*  O padrão Template Method favorece o reaproveitamento de códigos comuns entre classes, evitando assim duplicações de códigos. Aplicamos o pattern Template Method com a criação de um método concreto na classe “mãe”, que chama métodos abstratos implementados nas classes “filhas”. A ideia desse padrão método template é que tenhamos justamente um método que funciona como um template, como um modelo que faz parte do processo, mas outra parte ele delega. Mais informações: https://refactoring.guru/design-patterns/template-method

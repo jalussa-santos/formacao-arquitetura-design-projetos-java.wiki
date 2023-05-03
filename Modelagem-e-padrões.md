@@ -21,4 +21,4 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 
 #### State
 
-*  O padrão State. Mais informações: https://refactoring.guru/design-patterns/state
+*  O padrão State, assim como o padrão Strategy, resolve o problema de muitos ifs no código. Esse padrão é utilizado quando temos uma transição de estados ou quando precisamos aplicar alguma regra ou algum algoritmo baseado em um estado de um objeto de uma classe. Mais informações: https://refactoring.guru/design-patterns/state

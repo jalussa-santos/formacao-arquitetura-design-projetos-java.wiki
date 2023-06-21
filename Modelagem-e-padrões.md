@@ -32,3 +32,7 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 *  Então foi criado uma variação no padrão com ideia seria separar em duas classes. Uma classe só para representar os dados, as informações que são necessárias para o comando e a outra classe só para executar de fato o comando com essas dependências que são as dependências para o comando ser executado. Mais informações: https://refactoring.guru/design-patterns/command.
 
 #### Observer
+
+* O padrão Observer também é conhecido como listener (ouvinte) onde tem classes que estão observando/escutando um determinado evento, no caso, classes ouvintes observadores. Um exemplo de observador no exercício aplicado é a classe "EnviarEmailPedido", assim como a classe salvar, onde elas ficam observando alguma coisa e quando ela for chamada ela vai executar esse código. Quando utilizamos o padrão Observer, quem estiver interessado, quem estiver observando vai ser notificado e vai executar a sua própria ação, esse é um exemplo de inversão de controle em vez de chamarmos classe por classe, nós disparamos o evento e cada uma das classes vão ser notificadas e elas é que vão reagir a esse evento. Essa é a ideia para você diminuir o acoplamento. 
+
+* O padrão Observer é utilizado por bibliotecas que trabalham com eventos, por exemplo, o Spring e o CDI, possuem componentes que auxiliam a trabalhar com eventos. Mais informações: https://refactoring.guru/design-patterns/observer.

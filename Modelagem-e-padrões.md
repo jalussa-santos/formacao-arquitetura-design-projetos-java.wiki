@@ -4,7 +4,7 @@
 
 Padrões focados mais na parte de comportamento, na parte dos métodos de estado e interação entre os objetos
 
-## Design Patterns
+## Design Patterns:
 
 #### Strategy
 
@@ -36,3 +36,14 @@ Padrões focados mais na parte de comportamento, na parte dos métodos de estado
 * O padrão Observer também é conhecido como listener (ouvinte) onde tem classes que estão observando/escutando um determinado evento, no caso, classes ouvintes observadores. Um exemplo de observador no exercício aplicado é a classe "EnviarEmailPedido", assim como a classe salvar, onde elas ficam observando alguma coisa e quando ela for chamada ela vai executar esse código. Quando utilizamos o padrão Observer, quem estiver interessado, quem estiver observando vai ser notificado e vai executar a sua própria ação, esse é um exemplo de inversão de controle em vez de chamarmos classe por classe, nós disparamos o evento e cada uma das classes vão ser notificadas e elas é que vão reagir a esse evento. Essa é a ideia para você diminuir o acoplamento. 
 
 * O padrão Observer é utilizado por bibliotecas que trabalham com eventos, por exemplo, o Spring e o CDI, possuem componentes que auxiliam a trabalhar com eventos. Mais informações: https://refactoring.guru/design-patterns/observer.
+
+
+## Padrões estruturais
+
+Os padrões estruturais explicam como montar objetos e classes em estruturas maiores mas ainda mantendo essas estruturas flexíveis e eficientes.
+
+## Design Patterns:
+
+#### Adapter
+
+* O padrão adapter é utilizado para adaptar as integrações quando as interfaces não batem com o que a gente precisa, exemplo, quando precisa ser utilizado código legado ou código de componentes externos ao sistema. Então cria-se uma classe no meio que vai fazer essa adaptação, essa ponte entre a minha classe e esse mundo externo.  Utilizando interfaces e polimorfismos do jeito que deixa o código bem flexível, possibilitando trocar de adaptadores, conforme a necessidade. Mais informações: https://refactoring.guru/pt-br/design-patterns/adapter

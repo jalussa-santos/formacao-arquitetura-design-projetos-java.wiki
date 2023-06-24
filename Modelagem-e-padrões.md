@@ -47,3 +47,7 @@ Os padrões estruturais explicam como montar objetos e classes em estruturas mai
 #### Adapter
 
 * O padrão adapter é utilizado para adaptar as integrações quando as interfaces não batem com o que a gente precisa, exemplo, quando precisa ser utilizado código legado ou código de componentes externos ao sistema. Então cria-se uma classe no meio que vai fazer essa adaptação, essa ponte entre a minha classe e esse mundo externo.  Utilizando interfaces e polimorfismos do jeito que deixa o código bem flexível, possibilitando trocar de adaptadores, conforme a necessidade. Mais informações: https://refactoring.guru/pt-br/design-patterns/adapter
+
+#### Decorator 
+
+* 

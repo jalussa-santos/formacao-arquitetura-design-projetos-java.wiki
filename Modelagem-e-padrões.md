@@ -50,4 +50,4 @@ Os padrões estruturais explicam como montar objetos e classes em estruturas mai
 
 #### Decorator 
 
-* 
+* O padrão Decorator permite adicionar novos comportamentos a um objeto, tornando o código bastante flexível e dinâmico. Um objeto é composto por outro objeto e essa composição vai alterar o comportamento original. O imposto continua sendo um imposto, só que tem ICMS, que pode ser combinado ou decorado com ISS, e ainda decorado com IPI ou com qualquer outro imposto que for surgindo. Por exemplo, o ISS é 6 e pode ser composto com o ICMS, que o cálculo é 10, e juntando os dois, o novo cálculo vai ser 16. Vai se adicionando novas características sem alterar o código existente. Isso me dá uma flexibilidade muito grande e me dá uma segurança maior, porque não tenho que mexer no código já existente. Mais informações: https://refactoring.guru/pt-br/design-patterns/decorator

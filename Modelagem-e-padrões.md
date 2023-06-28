@@ -55,3 +55,7 @@ Os padrões estruturais explicam como montar objetos e classes em estruturas mai
 #### Composite 
 
 * O padrão Composite é utilizado trabalhar com coleções de itens que podem ter mais de uma implementação. No exemplo proposto, abordagem foi de poder representar tanto orçamentos quanto itens de forma semelhante, através da interface Orcavel para percorrer toda a nossa árvore de itens "orçáveis". Então a ideia é compor um objeto com outro, no caso, o orçamento recebe outro orçamento, que tem uma lista de itens, e assim vai se compondo objetos como se fosse uma estrutura de árvore e os objetos vão se compondo sem adicionar não novas características, mas podendo modificar alguma característica interna. Mais informações: https://refactoring.guru/pt-br/design-patterns/composite
+
+#### Facade
+
+* O padrão facade fornece acesso a uma pequena parte de um sistema, através de uma única classe (fachada), e que essa classe pode acabar utilizando várias outras classes desse "sub-sistema". A classe da acesso a poucos métodos públicos (um só, no nosso caso), com toda a infraestrutura necessária para realizar a tarefa. Esse acesso é uma forma simplificada de acessar a uma parte complexa ou grande do nosso sistema, como autenticação, acesso a sistema de arquivos, cache, etc. Uma classe de fachada, contendo apenas a funcionalidade desejada, pode ser bastante útil. Mais informações: https://refactoring.guru/pt-br/design-patterns/facade

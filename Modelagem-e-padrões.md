@@ -59,3 +59,5 @@ Os padrões estruturais explicam como montar objetos e classes em estruturas mai
 #### Facade
 
 * O padrão facade fornece acesso a uma pequena parte de um sistema, através de uma única classe (fachada), e que essa classe pode acabar utilizando várias outras classes desse "sub-sistema". A classe da acesso a poucos métodos públicos (um só, no nosso caso), com toda a infraestrutura necessária para realizar a tarefa. Esse acesso é uma forma simplificada de acessar a uma parte complexa ou grande do nosso sistema, como autenticação, acesso a sistema de arquivos, cache, etc. Uma classe de fachada, contendo apenas a funcionalidade desejada, pode ser bastante útil. No exemplo prático, com a aplicação do Observer, automaticamente já foi aplicado o padrão facade. Mais informações: https://refactoring.guru/pt-br/design-patterns/facade
+
+#### Proxy 

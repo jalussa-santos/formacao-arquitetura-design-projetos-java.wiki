@@ -17,3 +17,15 @@
 #### TDD: Test-Driven Development - Desenvolvimento Guiado pelo Teste
 
 * É a abordagem onde os testes guiam todo o desenvolvimento, ou seja, começamos a escrever o teste automatizado para depois implementar o código. O teste é como se fosse um rascunho, por meio do qual identificamos que classe vamos criar, o seu nome, quais métodos usaremos, quais serão os parâmetros e o retorno desejado. Então, à medida que o teste é escrito, também implementamos o código que alcança o resultado desejado. No TDD, escrevemos o teste, implementamos o mínimo necessário para ele funcionar corretamente num determinado cenário e passamos por uma terceira etapa que é a refatoração (ou refactoring), prática usada para melhorar um código existente.
+
+* Vantagens do TDD: 
+
+1. Código já sai "testado".  Na abordagem tradicional (implementação primeiro e depois teste), o fato de deixarmos o teste por último faz com que muitas pessoas pulem essa etapa. Especialmente se estamos trabalhando com uma funcionalidade muito complexa. No TDD, isso não acontece porque a escrita do teste é a primeira etapa do processo.
+
+2. Evita testes "viciados" na implementação, ou seja, quando escrevemos o teste pensando na implementação. Essa é uma prática que devemos evitar porque o teste tem que ser voltado para garantir um determinado comportamento, independentemente de como vai ser feita a sua implementação.
+
+3. Refatoração faz parte do processo, permitindo melhorias no código de maneira contínua. Às vezes, na correria, não testamos nem refatoramos nossos códigos. A longo prazo, isso é uma vantagem porque significa que temos um código com uma boa cobertura de testes e de boa qualidade.
+
+4. Ajuda a manter o foco. Às vezes, estamos pensando em milhões de coisas em simultâneo, enquanto escrevemos um código. Isso pode levar à criação de estruturas desnecessárias e ao erro. No TDD, implementamos um cenário de cada vez, mantendo o foco nele até o fim do ciclo.
+
+5. Tendência a escrever um código mais simples, tanto para o teste quando para a implementação. Esse não é um benefício automático, mas tende a acontecer naturalmente conforme adquirimos experiência. Isso porque, ao começar pelo teste, queremos que ele seja o mais simples possível para podermos partir logo para a implementação.

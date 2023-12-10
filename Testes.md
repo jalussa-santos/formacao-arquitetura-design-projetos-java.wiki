@@ -29,3 +29,6 @@
 4. Ajuda a manter o foco. Às vezes, estamos pensando em milhões de coisas em simultâneo, enquanto escrevemos um código. Isso pode levar à criação de estruturas desnecessárias e ao erro. No TDD, implementamos um cenário de cada vez, mantendo o foco nele até o fim do ciclo.
 
 5. Tendência a escrever um código mais simples, tanto para o teste quando para a implementação. Esse não é um benefício automático, mas tende a acontecer naturalmente conforme adquirimos experiência. Isso porque, ao começar pelo teste, queremos que ele seja o mais simples possível para podermos partir logo para a implementação.
+
+* Quando utilizar TDD? No geral, vamos perceber melhores resultados quando usamos o TDD para implementar funcionalidades complexas, cuja estrutura ainda não está totalmente clara desde o começo. Nesses casos, o TDD é de grande ajuda porque funciona como um rascunho. Porém, ao trabalhar com códigos mais simples, sem muitos problemas de design, talvez não valha a pena usar o TDD porque não vamos sentir tanto os seus benefícios.
+

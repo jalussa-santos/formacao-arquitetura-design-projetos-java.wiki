@@ -10,9 +10,23 @@
 
 * Biblioteca gratuita e de código aberto para a escrita de testes automatizados em linguagem Java e foi criada em 1995 por Kent Beck e Erich Gamma. A função principal é simplificar a escrita de testes de unidade (ou testes unitários), que são a categoria mais simples dos testes automatizados. 
 
-* O método de teste será executado pelo JUnit inserindo a anotação @Test antes dele e a classe Assertions possui vários métodos estáticos para fazer assertivas, ou seja, verificações se o código que escrevemos funciona corretamente. 
+* O método de teste será executado pelo JUnit inserindo a anotação `@Test` antes dele e a classe `Assertions` possui vários métodos estáticos para fazer assertivas, ou seja, verificações se o código que escrevemos funciona corretamente. 
 
 * As IDEs possuem plugins de integração com o JUnit, facilitando a análise dos resultados dos testes executados. A biblioteca também pode ser importada pelo configuração do plugin em um gerenciador de dependências ex.: Maven ou gradle
+
+* Assertions:
+
+1. AssertThrows
+
+1.1. A `IllegalARgumentException` é uma exception do próprio Java para casos em que há um parâmetro inválido e possibilita acrescentar uma mensagem ao erro. Para testar se a exception é a esperada, o Junit possui o método `assertThrows`. Com ela é possível verificar se um determinado método chamado "lança" (throws) uma exception. Para utilizar o `assertThrows`, antes de escrever um método, precisamos dizer a classe da exception que estamos esperando (IllegalArgumentException). Após fornecer essa informação, acrescentamos uma vírgula e passamos uma função lambda do Java 8 para informar o segundo parâmetro que retorna a exception. o JUnit vai verificar se essa exception (IllegalArgumentException) aconteceu durante a chamada do método.
+
+2. AssertEquals
+
+2.1. Para capturar a exception ou verificar variáveis na exception, se faz uso do `try/catch` para orientar o JUnit a tentar chamar a linha do método que retorna a exception. Se obtivermos uma exception, entraremos no catch conforme o esperado e podemos capturá-la com o `assertEquals`. O `assertEquals` verifica se a exception está vindo com a mensagem esperada, mas ele também pode ser usado para verificar outros tipos de dados, não somente string.
+
+3. Fail
+
+3.1. Para forçar uma falha, utilizamos o método `fail` e podemos escrever uma mensagem qualquer que será exibida no console em caso de falha. Se, por algum motivo, não lançarmos a exception esperada, podemos forçar uma falha com mensagem personalizada.
 
 #### TDD: Test-Driven Development - Desenvolvimento Guiado pelo Teste
 
@@ -31,4 +45,3 @@
 5. Tendência a escrever um código mais simples, tanto para o teste quando para a implementação. Esse não é um benefício automático, mas tende a acontecer naturalmente conforme adquirimos experiência. Isso porque, ao começar pelo teste, queremos que ele seja o mais simples possível para podermos partir logo para a implementação.
 
 * Quando utilizar TDD? No geral, vamos perceber melhores resultados quando usamos o TDD para implementar funcionalidades complexas, cuja estrutura ainda não está totalmente clara desde o começo. Nesses casos, o TDD é de grande ajuda porque funciona como um rascunho. Porém, ao trabalhar com códigos mais simples, sem muitos problemas de design, talvez não valha a pena usar o TDD porque não vamos sentir tanto os seus benefícios.
-

@@ -6,6 +6,7 @@
 
 * Garantem que a aplicação atende aos requisitos de negócio e ajudam a manter a qualidade da aplicação. Facilitam a manutenção do software, pois em qualquer alteração da aplicação os testes automatizados são executados trazendo um feedback rápido caso algum impacto seja detectado.
 
+
 #### Junit
 
 * Biblioteca gratuita e de código aberto para a escrita de testes automatizados em linguagem Java e foi criada em 1995 por Kent Beck e Erich Gamma. A função principal é simplificar a escrita de testes de unidade (ou testes unitários), que são a categoria mais simples dos testes automatizados. 
@@ -27,6 +28,7 @@
 3. Fail
 
 3.1. Para forçar uma falha, utilizamos o método `fail` e podemos escrever uma mensagem qualquer que será exibida no console em caso de falha. Se, por algum motivo, não lançarmos a exception esperada, podemos forçar uma falha com mensagem personalizada.
+
 
 #### TDD: Test-Driven Development - Desenvolvimento Guiado pelo Teste
 

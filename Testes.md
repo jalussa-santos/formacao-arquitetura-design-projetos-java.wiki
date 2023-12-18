@@ -7,7 +7,7 @@
 * Garantem que a aplicação atende aos requisitos de negócio e ajudam a manter a qualidade da aplicação. Facilitam a manutenção do software, pois em qualquer alteração da aplicação os testes automatizados são executados trazendo um feedback rápido caso algum impacto seja detectado.
 
 
-#### Junit
+### Junit
 
 * Biblioteca gratuita e de código aberto para a escrita de testes automatizados em linguagem Java e foi criada em 1995 por Kent Beck e Erich Gamma. A função principal é simplificar a escrita de testes de unidade (ou testes unitários), que são a categoria mais simples dos testes automatizados. 
 
@@ -15,21 +15,23 @@
 
 * As IDEs possuem plugins de integração com o JUnit, facilitando a análise dos resultados dos testes executados. A biblioteca também pode ser importada pelo configuração do plugin em um gerenciador de dependências ex.: Maven ou gradle
 
-* Assertions:
+#### Assertions:
 
-1. AssertThrows
+* AssertThrows
 
-1.1. A `IllegalARgumentException` é uma exception do próprio Java para casos em que há um parâmetro inválido e possibilita acrescentar uma mensagem ao erro. Para testar se a exception é a esperada, o Junit possui o método `assertThrows`. Com ela é possível verificar se um determinado método chamado "lança" (throws) uma exception. Para utilizar o `assertThrows`, antes de escrever um método, precisamos dizer a classe da exception que estamos esperando (IllegalArgumentException). Após fornecer essa informação, acrescentamos uma vírgula e passamos uma função lambda do Java 8 para informar o segundo parâmetro que retorna a exception. o JUnit vai verificar se essa exception (IllegalArgumentException) aconteceu durante a chamada do método.
+1. A `IllegalARgumentException` é uma exception do próprio Java para casos em que há um parâmetro inválido e possibilita acrescentar uma mensagem ao erro. Para testar se a exception é a esperada, o Junit possui o método `assertThrows`. Com ela é possível verificar se um determinado método chamado "lança" (throws) uma exception. Para utilizar o `assertThrows`, antes de escrever um método, precisamos dizer a classe da exception que estamos esperando (IllegalArgumentException). Após fornecer essa informação, acrescentamos uma vírgula e passamos uma função lambda do Java 8 para informar o segundo parâmetro que retorna a exception. o JUnit vai verificar se essa exception (IllegalArgumentException) aconteceu durante a chamada do método.
 
-2. AssertEquals
+* AssertEquals
 
-2.1. Para capturar a exception ou verificar variáveis na exception, se faz uso do `try/catch` para orientar o JUnit a tentar chamar a linha do método que retorna a exception. Se obtivermos uma exception, entraremos no catch conforme o esperado e podemos capturá-la com o `assertEquals`. O `assertEquals` verifica se a exception está vindo com a mensagem esperada, mas ele também pode ser usado para verificar outros tipos de dados, não somente string.
+2. Para capturar a exception ou verificar variáveis na exception, se faz uso do `try/catch` para orientar o JUnit a tentar chamar a linha do método que retorna a exception. Se obtivermos uma exception, entraremos no catch conforme o esperado e podemos capturá-la com o `assertEquals`. O `assertEquals` verifica se a exception está vindo com a mensagem esperada, mas ele também pode ser usado para verificar outros tipos de dados, não somente string.
 
-3. Fail
+* Fail
 
-3.1. Para forçar uma falha, utilizamos o método `fail` e podemos escrever uma mensagem qualquer que será exibida no console em caso de falha. Se, por algum motivo, não lançarmos a exception esperada, podemos forçar uma falha com mensagem personalizada.
+3. Para forçar uma falha, utilizamos o método `fail` e podemos escrever uma mensagem qualquer que será exibida no console em caso de falha. Se, por algum motivo, não lançarmos a exception esperada, podemos forçar uma falha com mensagem personalizada.
 
-* `@BeforeEach`, `@AfterEach`, `@BeforeAll` e `@AfterAll` são recursos que servem para auxiliar a escrita dos testes e deixar o código mais simples. O @BeforeAlle o @AfterAll podem ser úteis, por exemplo, quando queremos criar um arquivo no início dos testes e fechá-lo só no fim. Já o @BeforeEach e o @AfterEach podem servir para inicializar uma conexão e fechá-la dentro de cada um dos métodos.
+#### Recursos `@BeforeEach`, `@AfterEach`, `@BeforeAll` e `@AfterAll`
+
+* Servem para auxiliar a escrita dos testes e deixar o código mais simples. O @BeforeAlle o @AfterAll podem ser úteis, por exemplo, quando queremos criar um arquivo no início dos testes e fechá-lo só no fim. Já o @BeforeEach e o @AfterEach podem servir para inicializar uma conexão e fechá-la dentro de cada um dos métodos.
 
 1. BeforeEach: Recurso para chamar um método específico antes de cada método de teste.
 2. AfterEach: Serve para fazer alguma ação após cada método ser chamado.

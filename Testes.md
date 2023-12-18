@@ -29,6 +29,12 @@
 
 3.1. Para forçar uma falha, utilizamos o método `fail` e podemos escrever uma mensagem qualquer que será exibida no console em caso de falha. Se, por algum motivo, não lançarmos a exception esperada, podemos forçar uma falha com mensagem personalizada.
 
+* `@BeforeEach`, `@AfterEach`, `@BeforeAll` e `@AfterAll` são recursos que servem para auxiliar a escrita dos testes e deixar o código mais simples. O @BeforeAlle o @AfterAll podem ser úteis, por exemplo, quando queremos criar um arquivo no início dos testes e fechá-lo só no fim. Já o @BeforeEach e o @AfterEach podem servir para inicializar uma conexão e fechá-la dentro de cada um dos métodos.
+
+1. BeforeEach: Recurso para chamar um método específico antes de cada método de teste.
+2. AfterEach: Serve para fazer alguma ação após cada método ser chamado.
+3. BeforeAll/AfterAll: É um método estático e serve para fazer alguma ação, uma única vez, antes (Before) e depois(After) de executar todos os testes.
+
 
 #### TDD: Test-Driven Development - Desenvolvimento Guiado pelo Teste
 

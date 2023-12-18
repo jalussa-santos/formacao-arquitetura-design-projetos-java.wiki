@@ -55,3 +55,7 @@
 5. Tendência a escrever um código mais simples, tanto para o teste quando para a implementação. Esse não é um benefício automático, mas tende a acontecer naturalmente conforme adquirimos experiência. Isso porque, ao começar pelo teste, queremos que ele seja o mais simples possível para podermos partir logo para a implementação.
 
 * Quando utilizar TDD? No geral, vamos perceber melhores resultados quando usamos o TDD para implementar funcionalidades complexas, cuja estrutura ainda não está totalmente clara desde o começo. Nesses casos, o TDD é de grande ajuda porque funciona como um rascunho. Porém, ao trabalhar com códigos mais simples, sem muitos problemas de design, talvez não valha a pena usar o TDD porque não vamos sentir tanto os seus benefícios.
+
+#### Teste de método privado
+
+* Em alguns momentos será necessário cria métodos privados, mas esses métodos, como boa prática, não devem ser testados. Por serem privados, eles são métodos utilitários da classe, ou seja, usados internamente por ela. Logo testando o método público que utiliza o método privado, automaticamente o privado estará na cobertura de testes

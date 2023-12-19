@@ -59,3 +59,5 @@
 #### Teste de método privado
 
 * Em alguns momentos será necessário cria métodos privados, mas esses métodos, como boa prática, não devem ser testados. Por serem privados, eles são métodos utilitários da classe, ou seja, usados internamente por ela. Logo testando o método público que utiliza o método privado, automaticamente o privado estará na cobertura de testes
+
+### Selenium

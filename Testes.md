@@ -61,3 +61,10 @@
 * Em alguns momentos será necessário cria métodos privados, mas esses métodos, como boa prática, não devem ser testados. Por serem privados, eles são métodos utilitários da classe, ou seja, usados internamente por ela. Logo testando o método público que utiliza o método privado, automaticamente o privado estará na cobertura de testes
 
 ### Selenium
+
+* O Selenium, nascido em 2004, é uma biblioteca gratuita e opensource para testes end-to-end, interface do usuário e aceitação. O Selenium WebDriver, que nasceu por volta de 2007 e é focado em escrever testes utilizando linguagem de programação, como Java ou Python. O script escrito nessas linguagens pode ser integrado ao Selenium, responsável pela abstração do protocolo de comunicação com o browser, como por exemplo: clicar em um botão e preencher um formulário, suportando diversos browsers (Chrome, Firefox, Opera, etc). Além disso, a API que ele fornece é bem simples de ser utilizada, facilitando o desenvolvimento desses testes.
+
+* Uma curiosidade: o nome "Selenium" é derivado de um elemento da tabela periódica, e justamente por isso o seu símbolo é o "Se". O time responsável pelo Selenium também foi responsável por uma ferramenta de testes anterior, o Mercúrio, e o Selênio ajuda no combate de envenenamentos por mercúrio.
+
+### Selenium Webdriver
+
